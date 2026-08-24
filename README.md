@@ -23,14 +23,11 @@ Code/
 ├── install_env.bat
 ├── run_app.bat
 │
-├── data/
 ├── geojsonReef/
 ├── geojsonSeaweed/
 ├── js/
 ├── python/
-├── reef/
-├── rgb_layer/
-└── seaweed/
+└── rgb_layer/
 ```
 
 File `app.py` merupakan file utama aplikasi Streamlit. File `requirements.txt` berisi daftar library yang dibutuhkan. File `install_env.bat` digunakan untuk membuat environment dan menginstal library, sedangkan file `run_app.bat` digunakan untuk menjalankan aplikasi.
