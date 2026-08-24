@@ -1,0 +1,15 @@
+streamlit
+streamlit-folium
+streamlit-option-menu
+folium
+branca
+rasterio
+rioxarray
+xarray
+scipy
+matplotlib
+pandas
+numpy
+netcdf4
+h5netcdf
+geopandas
